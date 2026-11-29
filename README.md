@@ -2,6 +2,8 @@
 
 A simple to-do list with a dark purple theme. Tasks are saved to a file (`tasks.json`) on your computer, so they are still there when you close the browser.
 
+<img width="1917" height="1033" alt="image" src="https://github.com/user-attachments/assets/8e26bb82-7056-4042-9d97-6801cbedb8ad" />
+
 ## Features
 
 - Add tasks with the **Add** button or the Enter key
