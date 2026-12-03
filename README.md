@@ -1,8 +1,13 @@
 # To-Do List App
+#### Video Demo: <PASTE YOUR YOUTUBE URL HERE>
 
 A simple to-do list with a dark purple theme. Tasks are saved to a file (`tasks.json`) on your computer, so they are still there when you close the browser.
 
-<img width="1917" height="1033" alt="image" src="https://github.com/user-attachments/assets/8e26bb82-7056-4042-9d97-6801cbedb8ad" />
+<img width="1917" height="1033" alt="screenshot" src="https://github.com/user-attachments/assets/8e26bb82-7056-4042-9d97-6801cbedb8ad" />
+
+## Description
+
+<2-3 sentences: what the app is, who it's for, why you built it.>
 
 ## Features
 
@@ -14,20 +19,20 @@ A simple to-do list with a dark purple theme. Tasks are saved to a file (`tasks.
 - Empty-state message when there are no tasks
 - Data saved to `tasks.json` through a small Node.js server
 
-## Built with
-
-- HTML, CSS, JavaScript
-- Node.js (no extra packages)
-
 ## Project structure
 
-```
-├── index.html
-├── style.css
-├── script.js
-├── server.js
-└── tasks.json    (created automatically on the first save)
-```
+- `index.html`: <what it contains>
+- `style.css`: <what it handles, e.g. your theme choices>
+- `script.js`: <what it does, and what it sends to the server and when>
+- `server.js`: <what routes it has and what each one does>
+- `tasks.json`: created automatically on the first save
+
+## Design decisions
+
+- **Why a Node server and a JSON file?** <what you considered instead, and why you chose this>
+- **Why no extra packages?** <your reason>
+- **Hardest problem:** <one real bug or decision, and how you solved it>
+- **Trade-offs:** <what this design can't do, e.g. what happens with two browser tabs open or a corrupted file>
 
 ## How to run
 
@@ -40,13 +45,11 @@ node server.js
 
 3. Open http://localhost:3000 in your browser.
 
-Do not open `index.html` by double-clicking it. The page needs the server to save and load tasks.
-
-Stop the server with `Ctrl + C`.
+Do not open `index.html` by double-clicking it. The page needs the server to save and load tasks. Stop the server with `Ctrl + C`.
 
 ## How saving works
 
-Every change is sent to the server, which writes the list to `tasks.json` in the project folder. The file looks like this:
+Every change is sent to the server, which writes the list to `tasks.json` in the project folder:
 
 ```json
 [{"text": "Task 1", "done": true}, {"text": "Task 2", "done": false}]
