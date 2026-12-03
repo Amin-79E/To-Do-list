@@ -7,8 +7,8 @@ A simple to-do list with a dark purple theme. Tasks are saved to a file (`tasks.
 
 ## Description
 
+A simple web-based to-do list that runs locally and needs no internet connection. It is for anyone who wants to organize and track their activities and goals.
 
-A simple To-Do list app, works offline and is web based. for anyone who wants to organize and track their activities and goals.
 ## Features
 
 - Add tasks with the **Add** button or the Enter key
@@ -18,19 +18,19 @@ A simple To-Do list app, works offline and is web based. for anyone who wants to
 - Counter showing how many tasks are left
 - Empty-state message when there are no tasks
 - Data saved to `tasks.json` through a small Node.js server
-
+- 
 ## Project structure
 
-- `index.html`: the base HTML code, the structure and layout of the visible side of the application. 
-- `style.css`: handles the design and the overall appearance of the application.  
-- `script.js`: <what it does, and what it sends to the server and when>
-- `server.js`: <what routes it has and what each one does>
+- `index.html`: the base HTML, defining the structure and layout of the visible part of the application.
+- `style.css`: handles the design and overall appearance of the application.
+- `script.js`: <what it sends to the server, and when>
+- `server.js`: <its routes and what each one does>
 - `tasks.json`: created automatically on the first save
 
 ## Design decisions
 
-- Used Node.js to build the back-end of the application (using JavaScript) and for needing real-time communication.
-- The biggest hassle i faced is, how to save the data between session, in other words how to save the tasks if the server goes down.
+- **Node.js back end:** I used Node.js to build the back end in JavaScript since it involves API calls .
+- **Biggest challenge:** keeping tasks saved between sessions, even after the server stops. <how you solved it, and why a JSON file instead of `localStorage`>
 
 ## How to run
 
