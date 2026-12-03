@@ -7,8 +7,8 @@ A simple to-do list with a dark purple theme. Tasks are saved to a file (`tasks.
 
 ## Description
 
-<2-3 sentences: what the app is, who it's for, why you built it.>
 
+A simple To-Do list app, works offline and is web based. for anyone who wants to organize and track their activities and goals.
 ## Features
 
 - Add tasks with the **Add** button or the Enter key
@@ -21,8 +21,8 @@ A simple to-do list with a dark purple theme. Tasks are saved to a file (`tasks.
 
 ## Project structure
 
-- `index.html`: <what it contains>
-- `style.css`: <what it handles, e.g. your theme choices>
+- `index.html`: the base HTML code, the structure and layout of the visible side of the application. 
+- `style.css`: handles the design and the overall appearance of the application.  
 - `script.js`: <what it does, and what it sends to the server and when>
 - `server.js`: <what routes it has and what each one does>
 - `tasks.json`: created automatically on the first save
