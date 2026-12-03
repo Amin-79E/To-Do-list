@@ -35,7 +35,7 @@ A simple web-based to-do list that runs locally and needs no internet connection
 ## Design decisions
 
 - **Node.js back end:** I built the back end in Node.js so the whole project uses JavaScript. It needs no extra packages: nothing to install, just run `node server.js`.
-- **Biggest challenge:** keeping tasks saved between sessions, even after the server stops. Every change is written to `tasks.json`, and the page loads its tasks from that file on startup. JSON file instead of using localStorage since the data needs to be stored centrally and shared between multiple users or devices.
+- **Biggest challenge:** keeping tasks saved between sessions, even after the server stops. Every change is written to `tasks.json`, and the page loads its tasks from that file on startup. I used a JSON file written by a Node server instead of the browser's `localStorage` because the data then lives in a plain file in the project folder, not inside the browser. It survives clearing browser data, and it can be inspected, backed up or edited by hand.
 - **Limitations:** every save replaces the whole file, so with the app open in two tabs, the last save wins and can erase the other tab's changes. If a save fails (for example, the server stopped), the page only logs an error in the browser console and does not warn the user.
 
 ## How to run
