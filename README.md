@@ -29,10 +29,8 @@ A simple To-Do list app, works offline and is web based. for anyone who wants to
 
 ## Design decisions
 
-- **Why a Node server and a JSON file?** <what you considered instead, and why you chose this>
-- **Why no extra packages?** <your reason>
-- **Hardest problem:** <one real bug or decision, and how you solved it>
-- **Trade-offs:** <what this design can't do, e.g. what happens with two browser tabs open or a corrupted file>
+- Used Node.js to build the back-end of the application (using JavaScript) and for needing real-time communication.
+- The biggest hassle i faced is, how to save the data between session, in other words how to save the tasks if the server goes down.
 
 ## How to run
 
