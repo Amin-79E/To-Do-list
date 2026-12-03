@@ -35,5 +35,28 @@ A simple web-based to-do list that runs locally and needs no internet connection
 ## Design decisions
 
 - **Node.js back end:** I built the back end in Node.js so the whole project uses JavaScript. It needs no extra packages: nothing to install, just run `node server.js`.
-- **Biggest challenge:** keeping tasks saved between sessions, even after the server stops. Every change is written to `tasks.json`, and the page loads its tasks from that file on startup. <WRITE: why a JSON file written by a server, instead of the browser's localStorage? And what actually went wrong or took time before this worked?>
-- **Limitations:** every save replaces the whole file, so with the app open in two tabs, the last save wins and can erase the other tab's changes. If a save fails (for example, the server stopped), the page only
+- **Biggest challenge:** keeping tasks saved between sessions, even after the server stops. Every change is written to `tasks.json`, and the page loads its tasks from that file on startup. JSON file instead of using localStorage since the data needs to be stored centrally and shared between multiple users or devices.
+- **Limitations:** every save replaces the whole file, so with the app open in two tabs, the last save wins and can erase the other tab's changes. If a save fails (for example, the server stopped), the page only logs an error in the browser console and does not warn the user.
+
+## How to run
+
+1. Install [Node.js](https://nodejs.org).
+2. Open a terminal in the project folder and run:
+
+```bash
+node server.js
+```
+
+3. Open http://localhost:3000 in your browser.
+
+Do not open `index.html` by double-clicking it. The page needs the server to save and load tasks. Stop the server with `Ctrl + C`.
+
+## How saving works
+
+Every change is sent to the server, which writes the list to `tasks.json` in the project folder:
+
+```json
+[{"text": "Task 1", "done": true}, {"text": "Task 2", "done": false}]
+```
+
+To start fresh, stop the server and delete `tasks.json`.
