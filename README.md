@@ -60,3 +60,10 @@ Every change is sent to the server, which writes the list to `tasks.json` in the
 ```
 
 To start fresh, stop the server and delete `tasks.json`.
+
+## Possible additions:
+
+1. A choice to add time for each task.
+2. A counter that can be activated to know how much time did a task take you to finish.
+3. Pop up notifications about tasks and information related to them.
+4. A desk top version(polished).
