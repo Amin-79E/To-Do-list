@@ -1,5 +1,5 @@
 # To-Do List App
-#### Video Demo: <PASTE YOUR YOUTUBE URL HERE>
+#### Video Demo: https://youtu.be/9iTt7mNzPiQ
 
 A simple to-do list with a dark purple theme. Tasks are saved to a file (`tasks.json`) on your computer, so they are still there when you close the browser.
 
